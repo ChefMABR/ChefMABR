@@ -23,8 +23,7 @@
 
 ### Stats
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ChefMABR&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChefMABR&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://raw.githubusercontent.com/ChefMABR/ChefMABR/output/stats.svg" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ChefMABR&theme=tokyonight&hide_border=true" />
