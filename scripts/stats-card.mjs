@@ -25,6 +25,6 @@ const body = rows.map(([k, v], i) => `<g transform="translate(25,${70 + i * 25})
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="450" height="200" viewBox="0 0 450 200">
 <style>.t{font:600 18px 'Segoe UI',Ubuntu,sans-serif;fill:#70a5fd}.k{font:400 14px 'Segoe UI',Ubuntu,sans-serif;fill:#38bdae}.v{font:700 14px 'Segoe UI',Ubuntu,sans-serif;fill:#bf91f3}</style>
 <rect width="450" height="200" rx="6" fill="#1a1b27"/><text x="25" y="38" class="t">${title}</text>${body}</svg>`;
-mkdirSync("dist", { recursive: true });
-writeFileSync("dist/stats.svg", svg);
+mkdirSync("stats-out", { recursive: true });
+writeFileSync("stats-out/stats.svg", svg);
 console.log("stats.svg written", rows);
